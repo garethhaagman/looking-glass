@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Through the Looking Glass</title>
+  <style>
+    body { margin:0;height:100vh;background:#000;color:#ddd;font-family:monospace;display:flex;align-items:center;justify-content:center; }
+    #container { width:min(800px,90%);text-align:center; }
+    #prompt { font-style:italic;margin-bottom:1rem;color:#888; }
+    #inputBox { width:90%;padding:1rem;background:#000;color:#ddd;border:none;outline:none;font-size:1rem;caret-color:#ddd; }
+  </style>
+</head>
+<body>
+<div id="container">
+  <div id="prompt">{{ quote }}</div>
+  <form id="form">
+    >&nbsp;<input id="inputBox" autocomplete="off" autofocus style="background:transparent;border:none;outline:none;color:#ddd;font-family:monospace;font-size:1rem;width:auto;min-width:20ch;padding:0;" />
+  </form>
+</div>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: looking-glass-web
+    runtime: docker  
+    plan: free
+    region: oregon
+    branch: main
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: HOST
+        value: 0.0.0.0
+    autoDeployTrigger: commit
+    
+previews:
+  generation: off
